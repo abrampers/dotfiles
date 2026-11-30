@@ -64,8 +64,7 @@ and many more..
 
 * Workflow: one Emacs server, per-project toolchains
 
-A single Emacs server (started at login by =brew services=, =emacs --fg-daemon=) serves every project. Each buffer gets its project's Go ([[https://github.com/moovweb/gvm][gvm]]), Node ([[https://github.com/nvm-sh/nvm][nvm]]) and JDK environment through [[https://direnv.net][direnv]] and [[https://github.com/purcell/envrc][envrc.el]]. Design notes: =docs/plans/single-emacs-env.md=.
-
+A single Emacs server (started at login by =brew services=, =emacs --fg-daemon=) serves every project. Each buffer gets its project's Go ([[https://github.com/moovweb/gvm][gvm]]), Node ([[https://github.com/nvm-sh/nvm][nvm]]) and JDK environment through [[https://direnv.net][direnv]] and [[https://github.com/purcell/envrc][envrc.el]].
 - Go version comes from =go.mod= (a =toolchain= line wins, otherwise the highest installed patch of the =go= line's minor). Each repo gets its own gvm pkgset named after its =origin= remote, with a shared =GOMODCACHE=. gopls and goimports are installed into the pkgset.
 - Node comes from =.nvmrc=. JDK is 8 unless an untracked =.java-version= says otherwise.
 - =.envrc=, =.direnv/= and =.java-version= are in the global git ignore.
