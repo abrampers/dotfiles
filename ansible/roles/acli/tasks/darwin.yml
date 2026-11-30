@@ -1,0 +1,10 @@
+---
+- name: acli | darwin | configure atlassian acli tap
+  community.general.homebrew_tap:
+    name: atlassian/homebrew-acli
+    state: present
+
+- name: acli | darwin | install acli
+  community.general.homebrew:
+    name: acli
+    state: present
