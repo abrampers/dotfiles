@@ -70,6 +70,8 @@
       tags: [glab]
     - role: bruno
       tags: [bruno]
+    - role: acli
+      tags: [acli]
     - role: gh
       tags: [gh]
     - role: direnv
